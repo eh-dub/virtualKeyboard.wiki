@@ -22,3 +22,7 @@ Holding an arrow button down will result in the selected item continuously chang
 
 Since the sliding menu is a mesh object, it can be placed anywhere in the scene.
 If the menu needs to be placed in front of the user at all times, it can be created as a child of the user object.
+
+# Usage in a Project #
+
+# Implementation Details #
