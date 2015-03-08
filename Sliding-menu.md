@@ -1,0 +1,24 @@
+# Description #
+
+The sliding menu features two sections: a category section and an item section.
+By default, performing a counter-clockwise circle gesture will spawn the sliding menu. This gesture is configurable.
+
+## Category section ##
+
+The category section is positioned at the top of the menu, and features three components: a left arrow, the category name, and a right arrow.
+Tapping an arrow button with a finger will result in the category changing.
+Holding an arrow button down will result in the category continuously changing.
+Since each item list is associated with a category, the item list will also change along with the category name.
+
+## Item section ##
+
+The item section is positioned below the category section and also features three components: an up arrow, an item list and a down arrow.
+There is a selected item region in the middle of the list.
+Tapping this item will fire the selection event associated with it and close the menu.
+Tapping an arrow button with a finger will result in the item list scrolling up and down.
+Holding an arrow button down will result in the selected item continuously changing.
+
+## Placement ##
+
+Since the sliding menu is a mesh object, it can be placed anywhere in the scene.
+If the menu needs to be placed in front of the user at all times, it can be created as a child of the user object.
