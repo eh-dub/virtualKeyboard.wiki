@@ -14,3 +14,5 @@ If the menu needs to be placed in front of the user at all times, it can be crea
 # Usage in a Project #
 
 # Implementation Details #
+
+The main class is [RadialMenu](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/RadialMenu.cs). This class has several functions. Firstly, it keeps track of the selected arc and handles the selection and deselection events. Secondly, it keeps track of the materials used for the radial menu item backgrounds. Thirdly, it calculates the division of the radial menu into arcs within the *updateArcSectionProperties* method. Finally, it features several methods for use within the context menu in the Unity editor; these methods are marked with the *ContextMenu* attribute.
