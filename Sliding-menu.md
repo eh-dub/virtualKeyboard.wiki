@@ -26,3 +26,7 @@ If the menu needs to be placed in front of the user at all times, it can be crea
 # Usage in a Project #
 
 # Implementation Details #
+
+The main class behind the sliding list's functionality is [SlidingList](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingList.cs). This class handles each event associated with the sliding list control, such as changing categories or changing selected items.
+
+To detect each event, the [SlidingListCollisionInteractionManager](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingListCollisionInteractionManager.cs) class detects when each component of the sliding list encounters a collision. To avoid spurious collision detection, a *repeatedInteractionDelay* variable is used to filter collisions. Collision is detected using the [SlidingListInteractionOnCollision](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingListInteractionOnCollision.cs) class, which passes in the selected GameObject instance as a parameter to the OnSelect handler.
