@@ -7,4 +7,4 @@ This repository contains five different user controls:
 * [[Sliding menu]]
 * [[Radial menu]]
 
-These controls can be found under the following path: virtualKeyboard/Virtual Keyboard/Assets/.
+These controls can be found [here](https://github.com/asweingarten/virtualKeyboard/tree/master/Virtual%20Keyboard/Assets).
