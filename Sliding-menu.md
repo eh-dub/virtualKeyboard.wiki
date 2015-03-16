@@ -25,6 +25,10 @@ If the menu needs to be placed in front of the user at all times, it can be crea
 
 # Usage in a Project #
 
+To use the sliding list in a project, import the [SlidingList_2.0](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Resources/Prefabs/SlidingList_2.0.prefab) prefab into your Unity scene.
+
+Next, create a sliding list in your scene by dragging the prefab from the project view into the scene view. The sliding list can then be configured using the Unity editor, where you can choose what categories and list items the sliding list will contain.
+
 # Implementation Details #
 
 The main class behind the sliding list's functionality is [SlidingList](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingList.cs). This class handles each event associated with the sliding list control, such as changing categories or changing selected items.
