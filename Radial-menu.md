@@ -19,6 +19,8 @@ If the menu needs to be placed in front of the user at all times, it can be crea
 
 The main class is [RadialMenu](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/RadialMenu.cs). This class has several functions. Firstly, it keeps track of the selected arc and handles the selection and deselection events. Secondly, it keeps track of the materials used for the radial menu item backgrounds. Thirdly, it calculates the division of the radial menu into arcs within the *updateArcSectionProperties* method. Finally, it features several methods for use within the context menu in the Unity editor; these methods are marked with the *ContextMenu* attribute.
 
+Each arc is drawn by an instance of the [ArcMeshDrawer](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/ArcMeshDrawer.cs) class. This class keeps track of various properties associated with an arc, including the label, rim material and body material. It also handles mesh creation and deletion.
+
 Selection and deselection are handled by the [RadialMenuItemSelection](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/RadialMenuItemSelection.cs) class. If an arc experiences a collision, it is selected. When the collision state terminates due to the user moving her hand out of the arc, the arc is deselected. The *timeDelay* variable is used to avoid spurious collisions.
 
 Support for nested radial menus is provided by the [NestedRadialSwitcher](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/NestedRadialSwitcher.cs) class. This class adds a back option to the generated radial menu and handles the display of the new nested radial menu.
