@@ -1,7 +1,7 @@
 # Description #
 
 Conecptually, the directional pad consists of four keys (W, A, S and D) that can be used to move the user around the virtual environment.
-To use this controller, the user holds her hand out with the palm facing the floor. She then rotates her hand forward and backward to move in that direction. Similarly, she rotates her hand to the side to move left or right.
+To use this controller, the user holds her hand out with the palm facing the floor. She then rotates her hand forward and backward to move in that direction. Similarly, she rotates her hand to either side to move left or right.
 
 # Usage in a Project #
 
