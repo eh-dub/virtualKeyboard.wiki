@@ -35,9 +35,9 @@ The main class behind the sliding list's functionality is [SlidingList](https://
 
 To detect each event, the [SlidingListCollisionInteractionManager](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingListCollisionInteractionManager.cs) class detects when each component of the sliding list encounters a collision. To avoid spurious collision detection, a *repeatedInteractionDelay* variable is used to filter collisions.
 
-Collision is detected using the [SlidingListInteractionOnCollision](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingListInteractionOnCollision.cs) class, which passes in the selected GameObject instance as a parameter to the OnSelect handler.
+Collision is detected using the [SlidingListInteractionOnCollision](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingListInteractionOnCollision.cs) class, which passes in the selected *GameObject* instance as a parameter to the *OnSelect* handler.
 
-If a Leap Motion sensor is not available, the [SlidingListKeyboardInteractionManager](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingListKeyboardInteractionManager.cs) class can be used to trigger each event. Simply add this script to the SlidingList using the Unity editor and map each key to a trigger.
+If a Leap Motion sensor is not available, the [SlidingListKeyboardInteractionManager](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/SlidingListKeyboardInteractionManager.cs) class can be used to trigger each event. Simply add this script to the *SlidingList* instance using the Unity editor and map each key to a trigger.
 
 The [CategoryManager](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/CategoryManager.cs) class is used to populate and manage the categories. Each category consists of a [CategoryListItem](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/CategoryListItem.cs) class.
 
