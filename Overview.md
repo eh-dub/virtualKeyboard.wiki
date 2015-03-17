@@ -3,7 +3,6 @@
 This repository contains five different user controls:
 * [[Virtual keyboard]]
 * [[Directional pad]]
-* [[Ball cursor]]
 * [[Sliding menu]]
 * [[Radial menu]]
 
