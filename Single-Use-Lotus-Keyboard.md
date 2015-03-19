@@ -5,3 +5,7 @@ The single-use lotus keyboard consists of eight clusters arranged in a ring, wit
 # Usability #
 
 This keyboard has the lowest typing rates due to the need to continuously select a cluster and then a key to type a single character. However, it also has the highest accuracy. In addition, it offers the best user experience.
+
+# Usage in a Project #
+
+For an example of how to use this keyboard in a project, please refer to [this unity file.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/study_lotus_singleuse.unity)
