@@ -13,3 +13,5 @@ For an example of how to use this keyboard in a project, please refer to [this u
 # Implementation #
 
 The circular keyboard's functionality is implemented in the [*VirtualKeyboard*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/VirtualKeyboard.cs) and [*KeyActivator*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/KeyActivator.cs) classes.
+
+The *KeyActivator* class handles focus events for a single key. When the user's hand collides with the key, an *OnKeyLeapFocus* event is triggered and the key is highlighted. Similarly, when the user's hand leaves the key, an *OnKeyLeapFocusLost* event is triggered and the key reverts back to its original color.
