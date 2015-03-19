@@ -5,3 +5,7 @@ The circular keyboard consists of concentric rings of keys, with the most common
 # Usability #
 
 This keyboard has the highest typing rates. However, the key accuracy is not very good. In addition, it does not offer as positive a user experience as the other keyboard models.
+
+# Usage in a Project #
+
+For an example of how to use this keyboard in a project, please refer to [this unity file.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Study/study.unity)
