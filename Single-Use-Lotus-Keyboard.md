@@ -12,4 +12,4 @@ For an example of how to use this keyboard in a project, please refer to [this u
 
 # Implementation #
 
-The single-use lotus keyboard's functionality is handled by the [*LotusKeyboard*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/LotusKeyboard.cs), [*LotusCluster*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/LotusCluster.cs) and [*LotusClusterBoundary*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/LotusClusterBoundary.cs) classes.
+The single-use lotus keyboard's functionality is implemented in the [*LotusKeyboard*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/LotusKeyboard.cs), [*LotusCluster*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/LotusCluster.cs) and [*LotusClusterBoundary*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/LotusClusterBoundary.cs) classes.
