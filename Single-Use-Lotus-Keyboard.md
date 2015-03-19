@@ -2,6 +2,6 @@
 
 The single-use lotus keyboard consists of eight clusters arranged in a ring, with each cluster containing four keys. The keys are arranged in alphabetical order. The user moves her hand over a cluster to select it, bringing the cluster to the center of the ring. The user then moves her hand over one of the keys in the selected cluster to type it. The action of typing deselects the cluster, moving it back to the ring.
 
-# Usability Notes #
+# Usability #
 
 This keyboard has the lowest typing rates due to the need to continuously select a cluster and then a key to type a single character. However, it also has the highest accuracy. In addition, it offers the best user experience.
