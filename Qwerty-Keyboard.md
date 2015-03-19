@@ -4,4 +4,4 @@ The qwerty keyboard looks like a standard qwerty keyboard that faces the user. T
 
 # Usage Notes #
 
-Th qwerty keyboard's is faster to type with than the lotus keyboards, yet it is not as fast as the circular keyboard. Similarly, this keyboard's accuracy and user experience level falls between the lotus and circular keyboards.
+The qwerty keyboard is faster to type with than the lotus keyboards, yet it is not as fast as the circular keyboard. Similarly, this keyboard's accuracy and user experience level falls between the lotus and circular keyboards.
