@@ -9,3 +9,7 @@ This keyboard has the highest typing rates. However, the key accuracy is not ver
 # Usage in a Project #
 
 For an example of how to use this keyboard in a project, please refer to [this unity file.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Study/study.unity)
+
+# Implementation #
+
+The circular keyboard's functionality is implemented in the [*VirtualKeyboard*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/VirtualKeyboard.cs) and [*KeyActivator*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/KeyActivator.cs) classes.
