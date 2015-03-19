@@ -22,4 +22,4 @@ The *LotusCluster* class manages a single cluster. It moves the cluster around b
 
 The *LotusKeyboard* class manages the whole lotus keyboard. It handles the *OnKeyLeapFocus*, *OnKeyLeapFocusLost* and *LotusClusterSelected* events. Within these event handlers, it calls methods in *LotusCluster* to activate or deactivate the current cluster. It also uses the *KeyActivator* events to determine which key was typed. Note that *LotusKeyboard* ensures that only keys in the active cluster receive *KeyActivator* events.
 
-The look of the single-use lotus keyboard is determined by the [study_lotus_singleuse scene.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/study_lotus_singleuse.unity)
+The look and feel of the single-use lotus keyboard is determined by the [study_lotus_singleuse scene.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/study_lotus_singleuse.unity) The *deactivateClusterAfterKeyType* field is set to *true* in this scene in order to activate single-use mode.
