@@ -15,6 +15,10 @@ If the menu needs to be placed in front of the user at all times, it can be crea
 
 # Usage in a Project #
 
+To use the radial menu in a project, import the [NestedRadialMenu](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Resources/Prefabs/NestedRadialMenu.prefab) prefab into your Unity scene.
+
+Next, create a radial menu in your scene by dragging the prefab from the project view into the scene view. The radial menu can then be configured using the Unity editor, where you can choose the menu items and menu structure. You can also configure the materials of each arc and rim to make certain options stand out. Additionally, you can right-click the inspector of the RadialMenu script to access the custom context menu methods provided.
+
 # Implementation Details #
 
 The main class is [RadialMenu](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/RadialMenu.cs). This class has several functions. Firstly, it keeps track of the selected arc and handles the selection and deselection events. Secondly, it keeps track of the materials used for the radial menu item backgrounds. Thirdly, it calculates the division of the radial menu into arcs within the *updateArcSectionProperties* method. Finally, it features several methods for use within the context menu in the Unity editor; these methods are marked with the *ContextMenu* attribute.
