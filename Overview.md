@@ -1,9 +1,9 @@
 # Description #
 
-This repository contains five different user controls:
-* [[Virtual keyboard]]
-* [[Directional pad]]
-* [[Sliding menu]]
-* [[Radial menu]]
+This repository contains code for several different keyboard layouts:
+* [[Qwerty Keyboard]]
+* [[Single-Use Lotus Keyboard]]
+* [[Multiple-Use Lotus Keyboard]]
+* [[Circular Keyboard]]
 
-These controls can be found [here](https://github.com/asweingarten/virtualKeyboard/tree/master/Virtual%20Keyboard/Assets).
+The source code for the entire project can be found [here.](https://github.com/asweingarten/virtualKeyboard/tree/master/Virtual%20Keyboard/Assets)
