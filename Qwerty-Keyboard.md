@@ -5,3 +5,7 @@ The qwerty keyboard looks like a standard qwerty keyboard that faces the user. T
 # Usability #
 
 The qwerty keyboard is faster to type with than the lotus keyboards, yet it is not as fast as the circular keyboard. Similarly, this keyboard's accuracy and user experience level falls between the lotus and circular keyboards.
+
+# Usage in a Project #
+
+For an example of how to use this keyboard in a project, please refer to [this unity file.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/study_qwerty.unity)
