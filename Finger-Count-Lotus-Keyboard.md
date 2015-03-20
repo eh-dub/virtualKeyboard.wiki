@@ -8,14 +8,16 @@ For an example of how to use this keyboard in a project, please refer to [this u
 
 # Implementation #
 
-The finger count lotus keyboard's functionality is implemented in the [*LotusFingerCountKeyboard*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/LotusFingerCountKeyboard.cs), [*LotusFingerCountCluster*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/LotusFingerCountCluster.cs), [*LotusClusterFingerCountBoundary*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/LotusClusterFingerCountBoundary.cs) and [*KeyActivator*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/KeyActivator.cs) classes.
+The finger count lotus keyboard's functionality is implemented in the [*LotusFingerCountKeyboard*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/LotusFingerCountKeyboard.cs), [*LeapCursor*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/LeapCursor.cs), [*FingerCountColorSwitcher*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/FingerCountColorSwitcher.cs), [*LotusFingerCountCluster*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/LotusFingerCountCluster.cs), [*LotusClusterFingerCountBoundary*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/LotusClusterFingerCountBoundary.cs) and [*KeyActivator*](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/Scripts/KeyActivator.cs) classes.
 
-The *KeyActivator* class handles focus events for a single key. When the user's hand collides with the key, an *OnKeyLeapFocus* event is triggered. Similarly, when the user's hand leaves the key, an *OnKeyLeapFocusLost* event is triggered.
+The *LotusClusterFingerCountBoundary* class fires off a *LotusClusterSelected* event whenever the user's hand enters the cluster region.
 
-The *LotusClusterBoundary* class fires off a *LotusClusterSelected* event whenever the user's hand enters the cluster region.
+The *LotusClusterFingerCount* class manages a single cluster. In the Unity editor, the cluster has a set of four *KeyActivator* scripts attached to it that are each set to a different key. The *getActiveKey* method iterates through these *KeyActivator* scripts to determine the currently selected key in the cluster.
 
-The *LotusCluster* class manages a single cluster. It moves the cluster around based on whether the cluster has been activated. It also rearranges the keys within the cluster in horizontal and vertical directions based on the cluster's settings and activation state.
+The *LeapCursor* class is used to count the number of fingers the user has extended. Once the number of fingers extended has changed, an *OnFingerCountChanged* event is triggered.
 
-The *LotusKeyboard* class manages the whole lotus keyboard. It handles the *OnKeyLeapFocus*, *OnKeyLeapFocusLost* and *LotusClusterSelected* events. Within these event handlers, it calls methods in *LotusCluster* to activate or deactivate the current cluster. It also uses the *KeyActivator* events to determine which key was typed. Note that *LotusKeyboard* ensures that only keys in the active cluster receive *KeyActivator* events.
+The *FingerCountColorSwitcher* class handles the *OnFingerCountChanged* event, highlighting the selected key in each cluster and setting its *isActive* status to *true*.
 
-The look and feel of the single-use lotus keyboard is determined by the [study_lotus_singleuse scene.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/study_lotus_singleuse.unity) The *deactivateClusterAfterKeyType* field is set to *true* in this scene in order to activate single-use mode.
+The *LotusFingerCountKeyboard* class manages the whole lotus keyboard. It handles the *LotusClusterSelected* event by typing the selected cluster's activated key.
+
+The look and feel of the finger count lotus keyboard is determined by the [study_lotus_finger_count scene.](https://github.com/asweingarten/virtualKeyboard/blob/master/Virtual%20Keyboard/Assets/study_lotus_finger_count.unity)
